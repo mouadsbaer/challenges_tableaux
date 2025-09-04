@@ -1,0 +1,21 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+    int taille;
+    int tab[100];
+    int i;
+    printf("Un programme qui demande la taille du tableau puis ses éléments, et les affiche\n");
+    printf("veuillez saisir la taille du tableau :\n");
+    scanf("%d", &taille);
+    for(i=0; i<taille; i++){
+        printf("veuillez saisir la valeur %d\n", i+1);
+        scanf("%d", &tab[i]);
+    }
+
+     for(i=0; i<taille; i++){
+        printf("tab[%d] = %d \n", i,tab[i] );
+    }
+    return 0;
+}
