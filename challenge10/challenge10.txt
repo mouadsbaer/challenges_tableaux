@@ -1,0 +1,22 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+    int tab[6] , i;
+    int x;
+    printf("Un programme qui recherche un element specifique dans un tableau\n");
+    printf("veuillez saisir un element entier :\t");
+    scanf("%d", &x);
+    printf("veuillez saisir les elements du tableau :\n");
+    for(i=0; i<6 ; i++){
+        printf("tab[%d] = ", i+1);
+        scanf("%d", &tab[i]);
+    }
+    for(i=0 ; i<6 ; i++){
+        if(tab[i] == x){
+            printf("la valeur %d existe dans le tableau dans la position %d\n", tab[i], i);
+        }
+    }
+    return 0;
+}

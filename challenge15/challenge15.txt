@@ -1,0 +1,39 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+    int tab1[5], tab2[5], tab3[10];
+    int i;
+
+    printf("*** Un programme qui combine deux tableaux en un seul tableau fusionne ***\n");
+
+    printf("veuillez saisir les elements du premier tableau :\n");
+    for(i = 0; i < 5; i++) {
+        printf("tab1[%d] = ", i+1);
+        scanf("%d", &tab1[i]);
+    }
+
+    printf("veuillez saisir les elements du deuxieme tableau :\n");  // Corrigé
+    for(i = 0; i < 5; i++) {
+        printf("tab2[%d] = ", i+1);
+        scanf("%d", &tab2[i]);
+    }
+
+    // Copie correcte du premier tableau
+    for(i = 0; i < 5; i++) {
+        tab3[i] = tab1[i];
+    }
+
+    // Copie correcte du deuxième tableau
+    for(i = 0; i < 5; i++) {  // i de 0 à 4
+        tab3[i + 5] = tab2[i];  // tab3[5] à tab3[9]
+    }
+
+    printf("la combinaison de deux tableaux est :\n");
+    for(i = 0; i < 10; i++) {
+        printf("tab3[%d] = %d\n", i+1, tab3[i]);  // Corrigé "tab" en "tab3"
+    }
+
+    return 0;
+}

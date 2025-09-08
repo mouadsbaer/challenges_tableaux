@@ -1,0 +1,25 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+    int n;
+    int tab[6];
+    int i;
+
+    printf("Un programme qui multiplie chaque element du tableau par un facteur donne :\n");
+    printf("veuillez saisir un facteur :\n");
+    scanf("%d", &n);
+
+    for(i = 0; i < 6; i++) {
+        printf("tab[%d] = ", i+1);
+        scanf("%d", &tab[i]); // Correction ici
+    }
+
+    for(i = 0; i < 6; i++) {
+        tab[i] = tab[i] * n;
+        printf("tab[%d] = %d\n", i+1, tab[i]); // Ajout de \n pour la lisibilité
+    }
+
+    return 0;
+}

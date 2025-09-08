@@ -1,0 +1,34 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+    int tab[6];
+    int i, j;
+    int c; // pour faire le stock de variable :
+
+    printf("Un programme qui trie un tableau en ordre croissant :\n");
+    printf("veuillez saisir les elements du tableau :\n");
+    for(i=0; i<6 ; i++){
+        printf("tab[%d] = ", i+1);
+        scanf("%d", &tab[i]);
+    }
+    printf("***** le tableau sans tri :******\n");
+    for(i=0;i<6;i++)
+        printf("tab[%d] = %d\n", i+1, tab[i]);
+
+    for(i=0; i<6 ; i++){
+            for(j = i+1 ; j< 6 ;j++){
+        // le changement de variable de deux cases :
+        if(tab[j] < tab[i]){
+            c = tab[i];
+            tab[i] = tab[j];
+            tab[j] = c;
+        }
+        }
+    }
+    printf("******* le nouveax tableau trie est : *********\n");
+    for(i=0 ; i<6 ;i++)
+        printf("tab[%d] = %d\n", i+1, tab[i]);
+    return 0;
+}

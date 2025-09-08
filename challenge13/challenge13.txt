@@ -1,0 +1,20 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+    int tab[7];
+    int i;
+    printf("Un programme qui affiche uniquement les elements pairs d'un tableau\n");
+    printf("veuillez saisir les elements du tableau:\n");
+    for(i=0; i<7 ; i++){
+        printf("tab[%d] =  ", i+1);
+        scanf("%d", &tab[i]);
+    }
+    printf("les elements pairs de tableau sont :\n");
+    for(i=0; i<7 ; i++){
+        if(tab[i] % 2 == 0)
+        printf("tab[%d] = %d\n", i+1, tab[i]);
+    }
+    return 0;
+}

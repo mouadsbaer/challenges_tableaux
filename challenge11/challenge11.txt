@@ -1,0 +1,28 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+    int tab[6] , i;
+    int x , y;
+    printf("Un programme qui recherche un element specifique dans un tableau\n");
+    printf("veuillez saisir la valeur a remplacer:\t");
+    scanf("%d", &x);
+    printf("veuillez saisir la nouvelle valeur:\t");
+    scanf("%d", &y);
+    printf("veuillez saisir les elements du tableau :\n");
+    for(i=0; i<6 ; i++){
+        printf("tab[%d] = ", i+1);
+        scanf("%d", &tab[i]);
+    }
+    for(i=0 ; i<6 ; i++){
+        if(tab[i] == x){
+            tab[i] = y; // on remplace la valeur de x dans le tableau par la nouvelle valeur y
+        }
+    }
+    printf("le tableau apres l'insetion de nouvelle valeur :\n");
+    for(i=0; i<6 ; i++){
+        printf("tab[%d] = %d\n", i+1, tab[i]);
+    }
+    return 0;
+}

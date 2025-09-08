@@ -1,0 +1,21 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+    int tab[7];
+    int i;
+    int s;
+    printf("Un programme qui affiche uniquement les elements impairs d'un tableau\n");
+    printf("veuillez saisir les elements du tableau:\n");
+    for(i=0; i<7 ; i++){
+        printf("tab[%d] =  ", i+1);
+        scanf("%d", &tab[i]);
+    }
+    s= 0;
+    for(i=0; i<7 ; i++){
+        s = s + tab[i];
+    }
+    printf("la somme des elements du tableau est :\t%d", s);
+    return 0;
+}
